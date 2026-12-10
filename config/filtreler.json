@@ -1,0 +1,23 @@
+{
+  "min_puan": 4,
+  "oncelikli_odak_alanlari": [
+    "platform çalışması / platform work / gig economy / platform-mediated work",
+    "algoritmik yönetim / algorithmic management / AI in the workplace / algorithmic rights",
+    "sendikalar / trade unions / labour unions",
+    "toplu iş hukuku / collective labour law",
+    "toplu pazarlık / collective bargaining",
+    "grev / strike / industrial action",
+    "sosyal koruma / social protection",
+    "sosyal güvenlik / social security",
+    "ILO / International Labour Organization / Uluslararası Çalışma Örgütü",
+    "ECHR / ECtHR / European Court of Human Rights / AİHM"
+  ],
+  "genel_cerceve": [
+    "iş hukuku / labour law / employment law",
+    "endüstri ilişkileri / industrial relations"
+  ],
+  "haric_tutulacak_turler": [
+    "Book review / Kitap incelemesi",
+    "Editorial / Guest editorial"
+  ]
+}
