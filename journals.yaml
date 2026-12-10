@@ -38,9 +38,9 @@
   sections:
     - rss: https://journals.sagepub.com/action/showFeed?type=etoc&feed=rss&jc=ejoa
 
-    - name: "International Social Security Review"
+- name: "International Social Security Review"
   sections:
-    - rss: https://en.ilr-rit.org/rss/
+    - rss: https://onlinelibrary.wiley.com/feed/1468246x/most-recent
     
 - name: "Turkish Studies"
   sections:
