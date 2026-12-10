@@ -18,10 +18,6 @@
   sections:
     - rss: https://www.tandfonline.com/feed/rss/ftur20
 
-- name: "International Journal of Comparative Labour Law and Industrial Relations"
-  sections:
-    - rss: https://kluwerlawonline.com/feeds/IJCLLIR
-
 - name: "European Convention on Human Rights Law Review"
   sections:
     - rss: https://brill.com/abstract/journals/eclr/eclr-overview.xml
