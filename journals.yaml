@@ -18,10 +18,15 @@
   sections:
     - rss: https://www.tandfonline.com/feed/rss/ftur20
 
+- name: "International Journal of Comparative Labour Law and Industrial Relations"
+  sections:
+    - rss: https://kluwerlawonline.com/feeds/IJCLLIR
+    - rss: https://kluwerlawonline.com/feeds/IJCL
+
 - name: "European Convention on Human Rights Law Review"
   sections:
     - rss: https://brill.com/abstract/journals/eclr/eclr-overview.xml
-    
+
 - name: "Industrial Relations: A Journal of Economy and Society"
   sections:
     - rss: https://onlinelibrary.wiley.com/feed/1468232x/most-recent
@@ -37,7 +42,7 @@
 - name: "International Social Security Review"
   sections:
     - rss: https://onlinelibrary.wiley.com/feed/1468246x/most-recent
-    
+
 - name: "Turkish Studies"
   sections:
     - rss: https://www.tandfonline.com/feed/rss/rtur20
@@ -49,17 +54,11 @@
 - name: "Nordic Journal of Human Rights"
   sections:
     - rss: https://www.tandfonline.com/feed/rss/rnhr20
-    
-- name: " Comparative Labor Law & Policy Journal"
+
+- name: "Comparative Labor Law & Policy Journal"
   sections:
     - rss: https://digitalcommons.osgoode.yorku.ca/cllpj/recent.rss
 
-- name: "International Journal of Comparative Labour Law and Industrial Relations"
-  sections:
-    - rss: https://kluwerlawonline.com/feeds/IJCL   
-
-- name: "Human Rights Law Review "
+- name: "Human Rights Law Review"
   sections:
     - rss: https://academic.oup.com/rss/site_5167/3031.xml
-
-    
