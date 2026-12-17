@@ -16,7 +16,7 @@
 
 - name: "Transfer: European Review of Labour and Research"
   sections:
-    - rss: https://www.tandfonline.com/feed/rss/ftur20
+    - rss: https://journals.sagepub.com/action/showFeed?ui=0&mi=ehikzz&ai=2b4&jc=trsa&type=etoc&feed=rss
 
 - name: "International Journal of Comparative Labour Law and Industrial Relations"
   sections:
