@@ -2,6 +2,7 @@ import smtplib
 from email.message import EmailMessage
 import os
 import re
+import time
 import yaml
 import json
 import feedparser
@@ -9,6 +10,7 @@ from datetime import datetime
 from pathlib import Path
 from google import genai
 from google.genai import types
+from google.genai.errors import ServerError
 
 OUTPUT_DIR = Path("output")
 OUTPUT_DIR.mkdir(exist_ok=True)
@@ -123,11 +125,24 @@ Yalnızca JSON formatında şu yapıda liste döndür:
 ]
 """
     client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
-    response = client.models.generate_content(
-        model="gemini-3.5-flash-lite",
-        contents=prompt,
-        config=types.GenerateContentConfig(response_mime_type="application/json"),
-    )
+
+    max_retries = 4
+    response = None
+    for attempt in range(max_retries):
+        try:
+            response = client.models.generate_content(
+                model="gemini-3.5-flash-lite",
+                contents=prompt,
+                config=types.GenerateContentConfig(response_mime_type="application/json"),
+            )
+            break
+        except ServerError as e:
+            if attempt < max_retries - 1:
+                wait_sec = 15 * (2 ** attempt)  # 15s, 30s, 60s
+                print(f"Gemini sunucu yoğunluğu (503). {wait_sec} sn sonra tekrar deneniyor...")
+                time.sleep(wait_sec)
+            else:
+                raise e
 
     scored = json.loads(response.text)
     score_map = {item["link"]: item for item in scored}
@@ -193,15 +208,15 @@ def main():
                         "summary": item["summary"],
                     })
 
-    save_seen(new_seen)
-
-    html = build_html(results)
-    OUTPUT_FILE.write_text(html, encoding="utf-8")
-
     # Akıllı filtreleme ve JSON kaydı
     if flat_new_articles:
         newly_selected = filter_with_gemini(flat_new_articles)
         update_selected_file(newly_selected)
+
+    save_seen(new_seen)
+
+    html = build_html(results)
+    OUTPUT_FILE.write_text(html, encoding="utf-8")
 
     send_email(results)
 
